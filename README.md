@@ -18,7 +18,7 @@ Built as part of a React internship assignment with strict architectural constra
 
 ## 🚀 Live Demo
 
-🔗 [View Live Application](https://your-deployment-url.vercel.app) _(Add after deployment)_
+🔗 [View Live Application](https://69667f5a54d3f232837a4ac7--illustrious-alpaca-c1cc83.netlify.app/)
 
 ---
 
